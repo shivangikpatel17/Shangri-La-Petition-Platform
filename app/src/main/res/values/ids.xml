@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="appLogo" type="id" />
+    <item name="appName" type="id" />
+    <item name="appDescription" type="id" />
+    <item name="btnPetitionerLogin" type="id" />
+    <item name="btnPetitionerSignUp" type="id" />
+    <item name="btnCommitteeLogin" type="id" />
+    <item name="loginTitle" type="id" />
+    <item name="loginButton" type="id" />
+    <item name="registerOption" type="id" />
+    <item name="dashboardTitle" type="id" />
+    <item name="createPetitionButton" type="id" />
+    <item name="divider" type="id" />
+    <item name="allPetitionsLabel" type="id" />
+    <item name="petitionRecyclerView" type="id" />
+    <item name="footerNavigation" type="id" />
+    <item name="homeButton" type="id" />
+    <item name="pageHeading" type="id" />
+</resources>

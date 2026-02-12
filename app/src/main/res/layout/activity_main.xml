@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="@drawable/img_5">
+
+    <!-- Logo at the top -->
+    <ImageView
+        android:id="@+id/appLogo"
+        android:layout_width="346dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="45dp"
+        android:contentDescription="App Logo"
+        android:src="@drawable/img_4" />
+
+    <!-- App Name -->
+    <TextView
+        android:id="@+id/appName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shangri-La Petition"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#000"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Short Description -->
+    <TextView
+        android:id="@+id/appDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Making Signing Petitions More Easy"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Petitioner Login Button -->
+    <Button
+        android:id="@+id/btnPetitionerLogin"
+        android:layout_width="379dp"
+        android:layout_height="64dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#28428B"
+        android:text="Petitioner Login"
+        android:textSize="15dp"
+        android:textColor="#FFF" />
+
+    <!-- Petitioner Sign Up Button -->
+    <Button
+        android:id="@+id/btnPetitionerSignUp"
+        android:layout_width="379dp"
+        android:layout_height="61dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#28428B"
+        android:textSize="15dp"
+        android:text="Petitioner Registration"
+        android:textColor="#FFF" />
+
+    <!-- Petitions Committee Login Button -->
+    <Button
+        android:id="@+id/btnCommitteeLogin"
+        android:layout_width="377dp"
+        android:layout_height="62dp"
+        android:textSize="15dp"
+        android:backgroundTint="#28428B"
+        android:text="Committee Login"
+        android:textColor="#FFF" />
+
+</LinearLayout>

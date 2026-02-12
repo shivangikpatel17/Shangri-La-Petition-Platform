@@ -1,0 +1,86 @@
+{
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/api/users",
+      "description": "Create a new user",
+      "request": {
+        "fullName": "John Doe",
+        "email": "john.doe@example.com",
+        "bioId": "12345",
+        "password": "password123",
+        "dob": "1990-01-01"
+      },
+      "response": {
+        "status": "success",
+        "message": "User created successfully"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/{email}",
+      "description": "Retrieve a user by email",
+      "request": {
+        "email": "john.doe@example.com"
+      },
+      "response": {
+        "status": "success",
+        "data": {
+          "id": 1,
+          "username": "John Doe",
+          "email": "john.doe@example.com",
+          "bioId": "12345",
+          "dob": "1990-01-01"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/users/email-exists",
+      "description": "Check if an email already exists",
+      "request": {
+        "email": "john.doe@example.com"
+      },
+      "response": {
+        "status": "success",
+        "exists": true
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/species",
+      "description": "Add a new species",
+      "request": {
+        "name": "Tiger",
+        "description": "Large wild cat native to Asia.",
+        "image": "tiger_image_url"
+      },
+      "response": {
+        "status": "success",
+        "message": "Species added successfully"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/species",
+      "description": "Retrieve all species",
+      "response": {
+        "status": "success",
+        "data": [
+          {
+            "species_id": 1,
+            "species_name": "Tiger",
+            "species_description": "Large wild cat native to Asia.",
+            "species_image": "tiger_image_url"
+          },
+          {
+            "species_id": 2,
+            "species_name": "Lion",
+            "species_description": "Large cat found in Africa.",
+            "species_image": "lion_image_url"
+          }
+        ]
+      }
+    }
+  ]
+}

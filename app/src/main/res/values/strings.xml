@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="petition_status_array">
+        <item>Open</item>
+        <item>Closed</item>
+    </string-array>
+    <string name="app_name" />
+</resources>
